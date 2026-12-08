@@ -1,0 +1,20 @@
+{
+  "name": "dynaphopy",
+  "package": "dynaphopy",
+  "version": "1.0.0",
+  "title": "مكتبة dynaphopy للغة APL",
+  "description": "مكتبة dynaphopy للغة APL. كلمات عربية للغة APL تلف حزمة dynaphopy.",
+  "entry": "dynaphopy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dynaphopy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dynaphopy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dynaphopy"
+}
