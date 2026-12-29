@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة dynaphopy للغة APL
 
 مكتبة dynaphopy للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dynaphopy`.
